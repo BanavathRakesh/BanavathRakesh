@@ -14,25 +14,25 @@ About Me
 
 🧰 Technical Skills
 
-- Languages: Python, Java, C
-- Web: HTML, CSS, JavaScript
-- AI/ML: CNN, XGBoost, anomaly detection
-- Tools: Git, GitHub, Docker, Maven, Trivy
+ Languages: Python, Java, C
+ Web: HTML, CSS, JavaScript
+ AI/ML: CNN, XGBoost, anomaly detection
+Tools: Git, GitHub, Docker, Maven, Trivy
 - Databases: MySQL
 
-🌟 Featured Projects
+ Featured Projects
 
-🔐 Network Isolation Trap
+ Network Isolation Trap
 
 A Python-based cybersecurity honeypot project designed to detect suspicious activity and support security monitoring.
 
-🔗 "View Project" (https://github.com/BanavathRakesh/network-isolation-trap)
+ "View Project" (https://github.com/BanavathRakesh/network-isolation-trap)
 
 🛡️ DevSecOps Workshop
 
 Hands-on experience with Maven builds, Docker image hardening, Trivy security scanning, and container deployment.
 
-🔗 "View DevSecOps Workshop" (https://github.com/chethan-vinayak/DevSecOps_VCE)
+ "View DevSecOps Workshop" (https://github.com/chethan-vinayak/DevSecOps_VCE)
 
 📈 My Goals
 
@@ -41,13 +41,13 @@ Hands-on experience with Maven builds, Docker image hardening, Trivy security sc
 - Explore AI-powered cybersecurity solutions
 - Collaborate on meaningful open-source projects
 
-🤝 Let's Connect
+ Let's Connect
 
 - GitHub: "@BanavathRakesh" (https://github.com/BanavathRakesh)
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+ Thanks for visiting my profile! Feel free to explore my repositories.
 
 <!--
 ## 🛠️ Languages and Tools
